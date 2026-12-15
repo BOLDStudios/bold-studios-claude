@@ -13,6 +13,30 @@ Run your BOLD Studios account from a conversation with Claude. This plugin conne
 - **Transcripts:** transcribe recordings and turn them into show notes, quotes, clips and captions.
 - **Project updates, embeds and publishing:** announce updates to subscribers, manage embeds, and review social posts and engagement.
 
+## Example: BOLD Calendar in plain sentences
+
+No code and no exact wording. Connect once, then type what you want the way you would say it to a person. Claude acts as you, so it can only see and change the calendars your account can.
+
+| What you type | What happens |
+| --- | --- |
+| What calendars do I have? | Claude lists your calendars by name, so you can refer to them in the next request. |
+| Make a calendar called Saturday Outreach. | A new calendar is created on your account and is ready for events and bookings. |
+| What is on the outreach calendar next week? | Claude reads out every event on that calendar for those seven days. |
+| Add a volunteer night to the outreach calendar on the 28th at 6pm. | The event is added at that time and shows up straight away in BOLD Calendar. |
+| What times are free on my consultation calendar next Tuesday? | Claude lists the open times, worked out from your calendar, so a time already spoken for never appears. |
+| Book Sam Lee into the first open half hour on Thursday afternoon. | Claude checks the free times, books the first one and tells you which time it took. |
+| Who has booked with me this week? | Claude lists each booking with the person and the time. |
+| Cancel the 3pm booking on Friday and tell me who it was. | Claude finds the booking, cancels it and tells you who it was for. |
+| Move my Thursday 10am booking to Friday at 10. | Claude books the new time and cancels the old one. Those are two separate steps, so check its reply says both are done. |
+
+Still done in BOLD Calendar itself, not from Claude:
+
+- **Fill-in bench:** asking for a fill-in and answering one happen from the rota link your volunteers already use.
+- **Payments:** nothing is collected at booking yet, from Claude or anywhere else.
+- **Booking questions:** custom questions on a booking form are not built yet.
+
+The same guide, kept current, is at [boldstudios.io/products/calendar/guide](https://boldstudios.io/products/calendar/guide).
+
 ## Skills included
 
 | Skill | Use it for |
