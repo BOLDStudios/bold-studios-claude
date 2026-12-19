@@ -5,9 +5,9 @@ Run your BOLD Studios account from a conversation with Claude. This plugin conne
 ## What you can do
 
 - **Email marketing (BOLD Send):** add and update contacts, build audiences, draft campaigns for your review, read campaign results, and handle unsubscribes.
-- **E-signatures (BOLD Sign):** send documents for signature with ordered signers, track who has signed, pull the audit trail, and void a request.
+- **E-signatures (BOLD Sign):** send documents and saved templates for signature with ordered signers, run public signing links, track who has signed, pull the audit trail, and void a request.
 - **Scheduling (BOLD Calendar):** find real open times, take and cancel bookings, and put events on a calendar.
-- **Website edits:** change the editable text on a site built by BOLD Studios, preview drafts, publish, and roll back.
+- **Website edits:** change the words, swap the pictures and show or hide sections on a site built by BOLD Studios, preview drafts, publish, and roll back.
 - **Tracked links and QR codes:** create one tracked link per placement and compare scans.
 - **Referral programs (BOLD Refer):** set up a program, add partners with their own links, record sales, and see what is owed.
 - **Transcripts:** transcribe recordings and turn them into show notes, quotes, clips and captions.
@@ -59,10 +59,20 @@ The same guide, kept current, is at [boldstudios.io/products/calendar/guide](htt
 
 ## Install
 
+The quickest way: open [boldstudios.io/setup](https://boldstudios.io/setup). It walks you through connecting Claude one step at a time and shows Claude answering a question about your own account before you leave the page.
+
 - **Claude (web, desktop, mobile, Cowork):** add BOLD Studios from the directory under Customize, then connect the BOLD Studios connector on the plugin's Connectors tab and sign in with your BOLD Studios account.
 - **Claude Code:** install the plugin from the directory with `/plugin`, then run `/mcp` to sign in.
 
 You need a BOLD Studios account. Create one free at [boldstudios.io](https://boldstudios.io).
+
+## Pricing
+
+The plugin is free. It uses your BOLD Studios account, which is free to start:
+
+- Reading anything (your calendar, contacts, documents, results) costs nothing.
+- A few actions cost a small amount from your BOLD balance, and only when they succeed. BOLD Sign, for example, is 10 cents an envelope sent through the API. Every price is in the getting-started skill and on [boldstudios.io/developers](https://boldstudios.io/developers).
+- BOLD Send gives 2,000 free sends a month, then $1.00 per 1,000. BOLD Sign is free for 5 documents a month. Plans are at [boldstudios.io/plans](https://boldstudios.io/plans).
 
 ## What this plugin connects to and sends
 
@@ -78,8 +88,8 @@ The plugin contains skills (text instructions) and one connector reference. It r
 
 BOLD Studios handles your data under its [privacy policy](https://boldstudios.io/legal/privacy). Terms of service: [boldstudios.io/legal/terms](https://boldstudios.io/legal/terms). The plugin itself stores nothing.
 
-## Support
+## Feedback and support
 
-Questions or problems: [boldstudios.io/contact](https://boldstudios.io/contact). Developer documentation: [boldstudios.io/developers](https://boldstudios.io/developers).
+Tell us what worked, what did not, and what you want Claude to do next at [boldstudios.io/contact](https://boldstudios.io/contact). We read every note, and questions or problems go to the same place. Developer documentation: [boldstudios.io/developers](https://boldstudios.io/developers).
 
 Made by BOLD Studios.
