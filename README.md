@@ -12,6 +12,9 @@ Run your BOLD Studios account from a conversation with Claude. This plugin conne
 - **Referral programs (BOLD Refer):** set up a program, add partners with their own links, record sales, and see what is owed.
 - **Transcripts:** transcribe recordings and turn them into show notes, quotes, clips and captions.
 - **Project updates, embeds and publishing:** announce updates to subscribers, manage embeds, and review social posts and engagement.
+- **Daily planning (BOLD Clarity):** read your day, circle the one thing that matters, open the focus timer on it, log time you worked, and close the day with an evening review.
+- **Video testimonials (BOLD Capture):** find approved customer, donor or member videos by label or date, see what is waiting for review, and change the prompt cards your widget asks, after you approve the words.
+- **Clips (BOLD Clip):** upload a sermon, podcast or show, find the moments worth posting, read the review queue and quality checks, and ask for a new version of a clip. A person approves every clip before it posts.
 
 ## Example: BOLD Calendar in plain sentences
 
@@ -50,6 +53,9 @@ The same guide, kept current, is at [boldstudios.io/products/calendar/guide](htt
 | `referral-programs` | BOLD Refer programs, partners and payouts due |
 | `transcripts` | Transcription and content repurposing |
 | `project-updates-and-embeds` | Updates, embeds and social publishing |
+| `daily-planning` | BOLD Clarity: the one thing, focus time and the evening review |
+| `video-testimonials` | BOLD Capture: approved videos and the widget's prompt cards |
+| `sermon-clips` | BOLD Clip: footage, moments, the review queue and revisions |
 
 ## Install
 
