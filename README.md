@@ -90,8 +90,6 @@ BOLD Studios handles your data under its [privacy policy](https://boldstudios.io
 
 ## Feedback and support
 
-Tell us what worked, what did not, and what you want Claude to do next: [boldstudios.io/feedback](https://boldstudios.io/feedback). We read every note.
-
-Questions or problems: [boldstudios.io/contact](https://boldstudios.io/contact). Developer documentation: [boldstudios.io/developers](https://boldstudios.io/developers).
+Tell us what worked, what did not, and what you want Claude to do next at [boldstudios.io/contact](https://boldstudios.io/contact). We read every note, and questions or problems go to the same place. Developer documentation: [boldstudios.io/developers](https://boldstudios.io/developers).
 
 Made by BOLD Studios.
