@@ -15,6 +15,7 @@ Run your BOLD Studios account from a conversation with Claude. This plugin conne
 - **Daily planning (BOLD Clarity):** read your day, circle the one thing that matters, open the focus timer on it, log time you worked, and close the day with an evening review.
 - **Video testimonials (BOLD Capture):** find approved customer, donor or member videos by label or date, see what is waiting for review, and change the prompt cards your widget asks, after you approve the words.
 - **Clips (BOLD Clip):** upload a sermon, podcast or show, find the moments worth posting, read the review queue and quality checks, and ask for a new version of a clip. A person approves every clip before it posts.
+- **Building your own site (BOLD Sites):** find your BOLD Sites projects, read their files, and change or add a file. Every change is saved to History first, and nothing is published until you press Publish in the editor.
 
 ## Example: BOLD Calendar in plain sentences
 
@@ -49,6 +50,7 @@ The same guide, kept current, is at [boldstudios.io/products/calendar/guide](htt
 | `e-signatures` | BOLD Sign documents and audit trails |
 | `scheduling` | Calendars, open times and bookings |
 | `website-edits` | Draft, publish and roll back site content |
+| `bold-sites-builder` | BOLD Sites: read your projects and change or add files, saved to History first |
 | `tracked-links` | Short links and QR codes with scan stats |
 | `referral-programs` | BOLD Refer programs, partners and payouts due |
 | `transcripts` | Transcription and content repurposing |
