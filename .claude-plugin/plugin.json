@@ -1,8 +1,8 @@
 {
   "name": "bold-studios",
   "displayName": "BOLD Studios",
-  "version": "1.1.0",
-  "description": "Run your BOLD Studios account from Claude: email marketing, e-signatures, booking calendars, website edits, tracked links and QR codes, referral programs, transcripts, project updates, daily planning with BOLD Clarity, video testimonials with BOLD Capture and sermon clips with BOLD Clip, with skills that know how each product works and what each action costs.",
+  "version": "1.2.0",
+  "description": "Run your BOLD Studios account from Claude: email marketing, e-signatures, booking calendars, website edits, tracked links and QR codes, referral programs, transcripts, project updates, daily planning with BOLD Clarity, video testimonials with BOLD Capture, sermon clips with BOLD Clip and building your own site in BOLD Sites, with skills that know how each product works and what each action costs.",
   "author": {
     "name": "BOLD Studios",
     "url": "https://boldstudios.io"
@@ -21,7 +21,8 @@
     "transcription",
     "daily-planner",
     "video-testimonials",
-    "video-clips"
+    "video-clips",
+    "website-builder"
   ],
   "icon": "./icon.png",
   "privacyPolicyUrl": "https://boldstudios.io/legal/privacy",

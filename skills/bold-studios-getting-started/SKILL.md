@@ -5,7 +5,7 @@ description: Orient in a BOLD Studios account. Use when the user first connects 
 
 # Getting started with BOLD Studios
 
-BOLD Studios is one account for email marketing (BOLD Send), e-signatures (BOLD Sign), booking calendars, website editing, tracked links and QR codes, referral programs (BOLD Refer), transcripts, embeds and project updates, a daily planner (BOLD Clarity), video testimonials (BOLD Capture) and clips from long videos (BOLD Clip). Every tool acts on the signed-in person's own account and nothing else.
+BOLD Studios is one account for email marketing (BOLD Send), e-signatures (BOLD Sign), booking calendars, website editing, tracked links and QR codes, referral programs (BOLD Refer), transcripts, embeds and project updates, a daily planner (BOLD Clarity), video testimonials (BOLD Capture), clips from long videos (BOLD Clip) and the sites people build themselves (BOLD Sites). Every tool acts on the signed-in person's own account and nothing else.
 
 ## First moves in a new conversation
 
@@ -34,7 +34,7 @@ Most reads are free. Paid actions draw from the BOLD balance in US cents, charge
 | Publishing analytics (`publish_analytics`) | $0.01 per call |
 | Finding clip moments in footage (`clip_mine_source`) | 60 credits (about $0.06) per minute of footage, 10 minute minimum per video, from BOLD credits |
 
-BOLD Clarity and BOLD Capture tools are free.
+BOLD Clarity, BOLD Capture and BOLD Sites tools are free.
 
 Before an action that will cost more than about $1.00 in one go (for example transcribing a long recording, or many links), state the estimate and ask the user to confirm.
 
