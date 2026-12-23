@@ -15,6 +15,7 @@ Run your BOLD Studios account from a conversation with Claude. This plugin conne
 - **Daily planning (BOLD Clarity):** read your day, circle the one thing that matters, open the focus timer on it, log time you worked, and close the day with an evening review.
 - **Video testimonials (BOLD Capture):** find approved customer, donor or member videos by label or date, see what is waiting for review, and change the prompt cards your widget asks, after you approve the words.
 - **Clips (BOLD Clip):** upload a sermon, podcast or show, find the moments worth posting, read the review queue and quality checks, and ask for a new version of a clip. A person approves every clip before it posts.
+- **Form protection (BOLD Form):** ask whether your website's forms are protected from spam, see what is missing and how each form is doing, and close the gaps after you approve the change.
 - **Building your own site (BOLD Sites):** find your BOLD Sites projects, read their files, and change or add a file. Every change is saved to History first, and nothing is published until you press Publish in the editor.
 
 ## Example: BOLD Calendar in plain sentences
@@ -58,6 +59,7 @@ The same guide, kept current, is at [boldstudios.io/products/calendar/guide](htt
 | `daily-planning` | BOLD Clarity: the one thing, focus time and the evening review |
 | `video-testimonials` | BOLD Capture: approved videos and the widget's prompt cards |
 | `sermon-clips` | BOLD Clip: footage, moments, the review queue and revisions |
+| `form-protection` | BOLD Form: is a form protected from spam, how it is doing, and closing the gaps |
 
 ## Install
 
