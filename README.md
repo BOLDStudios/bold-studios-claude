@@ -1,5 +1,7 @@
 # BOLD Studios for Claude
 
+[![Set up in Claude](https://img.shields.io/badge/Set_up_in_Claude-FF1F9C?style=for-the-badge)](https://boldstudios.io/setup) [![Developer docs](https://img.shields.io/badge/Developer_docs-1b0a14?style=for-the-badge)](https://boldstudios.io/developers)
+
 Run your BOLD Studios account from a conversation with Claude. This plugin connects Claude to your BOLD Studios account and adds skills that teach Claude how each BOLD product works, what each action costs, and which actions need your approval before they happen.
 
 ## What you can do
@@ -67,6 +69,11 @@ The quickest way: open [boldstudios.io/setup](https://boldstudios.io/setup). It 
 
 - **Claude (web, desktop, mobile, Cowork):** add BOLD Studios from the directory under Customize, then connect the BOLD Studios connector on the plugin's Connectors tab and sign in with your BOLD Studios account.
 - **Claude Code:** install the plugin from the directory with `/plugin`, then run `/mcp` to sign in.
+- **Only the connector, without the skills:** in Claude Code, run the line below, then `/mcp` to sign in. In any other app that speaks MCP, add the same address.
+
+  ```
+  claude mcp add --transport http bold-studios https://boldstudios.io/api/v1/mcp
+  ```
 
 You need a BOLD Studios account. Create one free at [boldstudios.io](https://boldstudios.io).
 
@@ -87,6 +94,13 @@ The plugin contains skills (text instructions) and one connector reference. It r
 - Every tool acts on your own account only. Personal details in results are limited to what the action needs.
 - Some actions cost a small amount from your BOLD balance, charged only when they succeed. Prices are listed in the getting-started skill and on the [developers page](https://boldstudios.io/developers).
 - Actions that send, publish, delete or void something are presented to you for approval first.
+
+## How a request works
+
+1. You sign in on boldstudios.io and approve the connection. No key to copy: it uses OAuth 2.1 with PKCE, and each connection can be revoked on its own from the [developers page](https://boldstudios.io/developers).
+2. You ask for something. Claude picks a tool. Each tool is labeled as reading, changing or not undoable, so Claude knows when to stop and show you first.
+3. BOLD checks the connection, its permissions, its limits and your balance, and then does the work in your account.
+4. A paid action is charged only after it succeeds. A failed request costs nothing.
 
 ## Privacy
 
