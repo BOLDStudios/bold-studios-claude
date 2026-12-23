@@ -37,8 +37,8 @@ No code and no exact wording. Connect once, then type what you want the way you 
 Still done in BOLD Calendar itself, not from Claude:
 
 - **Fill-in bench:** asking for a fill-in and answering one happen from the rota link your volunteers already use.
-- **Payments:** nothing is collected at booking yet, from Claude or anywhere else.
-- **Booking questions:** custom questions on a booking form are not built yet.
+- **Payments:** set a price or a deposit on a booking type in BOLD Calendar, and people pay on the booking page. When Claude books someone in for you, nothing is charged.
+- **Booking questions:** set them on each booking type in BOLD Calendar. Claude reads the answers when it lists your bookings, and a booking Claude makes itself skips them.
 
 The same guide, kept current, is at [boldstudios.io/products/calendar/guide](https://boldstudios.io/products/calendar/guide).
 
