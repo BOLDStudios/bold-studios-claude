@@ -9,7 +9,7 @@ BOLD Form takes the entries from a website's forms, and BOLD Shield checks each 
 
 ## Is my form protected?
 
-Call `forms_protection` first. It lists every form on the brands the user can edit, with:
+Call `forms_protection` first. When the user means one brand or one website, pass its `brand_id` (`forms_list` shows them), because an account with many brands gets a very long answer. For the whole account, lead with the totals `without_shield` and `open_to_any_site`, then name only the forms that are missing something. It lists each form with:
 
 - `missing`: what is not protected, worst first. An empty list means nothing is missing.
 - `protection`: whether BOLD Shield checks it (`shield`), the hidden trap field (`trap_field`), how many times one visitor may send in an hour, and the only `sites` allowed to post to it. An empty `sites` list means any website can.
