@@ -42,6 +42,22 @@ Still done in BOLD Calendar itself, not from Claude:
 
 The same guide, kept current, is at [boldstudios.io/products/calendar/guide](https://boldstudios.io/products/calendar/guide).
 
+## Example: a whole campaign from one conversation
+
+Tell Claude what is happening, when, and the page people should open. It uses your calendar, your tracked links and BOLD Send, and everything it makes is a draft or a link. Nothing is sent, posted or spent.
+
+| What you type | What happens |
+| --- | --- |
+| Set up a campaign for our community open day on Saturday, March 13. The page is https://example.org/open-day. We will share it by email, on a flyer and on Instagram. Drafts only. | Claude asks which calendar to use and puts the day on it, makes three tracked links (one for each place), writes the email and shows it to you, then writes the flyer and Instagram words with their own links in them. |
+| That email is right. Save it for the Families list. | The email is saved in BOLD Send as a draft, with no date on it. You open BOLD Send, read it once more and start it. |
+| How is the open day doing? Only read. | A week later, Claude finds the links by their titles, says how many people opened each one, and how the email did if it has gone out. |
+| Where should I put my effort this week? | One place, and the number behind it. |
+| What is waiting for my approval in BOLD Campaign? | For a campaign with ads, press and a team: what is stopping it, what is planned, promised and spent. Claude can read it. It cannot approve or launch it. |
+
+That first message costs 12 cents of your BOLD balance: 1 for the calendar entry, 2 for each link and 5 for the email draft. Checking how it is going costs 1 cent for each link Claude reads.
+
+To have the message written for you, fill in five boxes at [boldstudios.io/campaign-with-claude](https://boldstudios.io/campaign-with-claude) and paste what it gives you.
+
 ## Skills included
 
 | Skill | Use it for |
